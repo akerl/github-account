@@ -24,58 +24,95 @@ orgs:
   - name: aws-account
     description: Configuration for my AWS account
   - name: ballista
+    tag_bypass:
+      - 4341944
   - name: basiccache
     description: Simple key/value cache
+    tag_bypass:
+      - 4341944
   - name: blindclock
+    tag_bypass:
+      - 4341944
   - name: blog
     description: Jekyll blog for akerl.org
   - name: burglar
+    tag_bypass:
+      - 4341944
   - name: config-template
     description: Template for CI-driven config files
   - name: configvault
     description: Tool for managing configvault contents
+    tag_bypass:
+      - 4341944
   - name: cultivator
   - name: cultivator-puppetfile
   - name: cultivator-rubygems
   - name: cymbal
     description: Converts Ruby hash keys to symbols
+    tag_bypass:
+      - 4341944
   - name: dcs-library
   - name: dotfiles
     description: Personal system environment
   - name: frame
+    tag_bypass:
+      - 4341944
   - name: gandi-account
     description: Gandi account configuration
   - name: github-account
   - name: github-auth-lambda
     description: Handle Github OAuth via a Lambda
+    tag_bypass:
+      - 4341944
   - name: githubchart
     pages:
       branch: gh-pages
       path: /
     description: Contribution plotting from GitHub's feed
+    tag_bypass:
+      - 4341944
   - name: githubstats
     description: Object oriented interface for Github's contribution scoring system
+    tag_bypass:
+      - 4341944
   - name: go-indefinite-article
     description: Indefinite article parser for Go
+    tag_bypass:
+      - 4341944
   - name: go-lambda
     description: Helper for running Golang AWS Lambdas
+    tag_bypass:
+      - 4341944
   - name: goodcop
+    tag_bypass:
+      - 4341944
   - name: grafana-json
   - name: grafana-json-ledger
   - name: hf-library
     description: Quotes
   - name: hook-exporter
+    tag_bypass:
+      - 4341944
   - name: hss
     description: SSH helper
+    tag_bypass:
+      - 4341944
   - name: input
-    description: Simple golang library for soliciting user input via configurable
-      methods
+    description: Simple golang library for soliciting user input via configurable methods
+    tag_bypass:
+      - 4341944
   - name: keyboard
     description: Model 01 firmware
+    tag_bypass:
+      - 4341944
   - name: keylime
     description: Simple wrapper for using Mac Keychain
+    tag_bypass:
+      - 4341944
   - name: kvmtoggle
     description: Simple webserver to trigger KVM toggle shortcuts via USB OTG
+    tag_bypass:
+      - 4341944
   - name: lambda-basic-auth
   - name: ledgergraph
   - name: ledgerhelpers
@@ -88,24 +125,42 @@ orgs:
     description: LittleSnitch rule groups
   - name: logcabin
     description: Support dynamic loading of modules at runtime
+    tag_bypass:
+      - 4341944
   - name: macroquest
   - name: madlibrarian
     description: S3-backed quote library
+    tag_bypass:
+      - 4341944
   - name: madlibrarian-lambda
     description: Lambda code for MadLibrarian
+    tag_bypass:
+      - 4341944
   - name: meld
     description: Utility library for combining objects
+    tag_bypass:
+      - 4341944
   - name: metrics
     description: Simple Go library to emit Prometheus metrics
+    tag_bypass:
+      - 4341944
   - name: mq2glasses
     description: HUD-driven UI engine
   - name: navigate
     description: Use Chrome Devtools to navigate to a new URL from the command line
+    tag_bypass:
+      - 4341944
   - name: octoauth
     description: Lightweight wrapper to sanely handle OAuth tokens with Octokit
+    tag_bypass:
+      - 4341944
   - name: otgkey
     description: Send keypresses via USB gadget interface
+    tag_bypass:
+      - 4341944
   - name: pkgforge
+    tag_bypass:
+      - 4341944
   - name: pkgforge-golang-helper
     description: Helper for packaging golang tools
   - name: pkgforge-helper
@@ -116,46 +171,71 @@ orgs:
   - name: repo-checks
   - name: s3-auth-proxy
     description: Authenticated Lambda to proxy requests to S3
+    tag_bypass:
+      - 4341944
   - name: scripts
     description: personal helper scripts
   - name: simplefin-exporter
     description: SimpleFIN metrics exporter
+    tag_bypass:
+      - 4341944
   - name: slack-mastodon
     description: Slack bot that posts new things from a Mastodon feed
+    tag_bypass:
+      - 4341944
   - name: smoosh
     description: Tool for smooshing files from source repos into a target directory
+    tag_bypass:
+      - 4341944
   - name: spaarti
     description: Tool to maintain local clones of repos you have access to on GitHub
+    tag_bypass:
+      - 4341944
   - name: speculate
     description: Tool for assuming roles in AWS accounts
+    tag_bypass:
+      - 4341944
   - name: stock-exporter
     description: Metrics exporter for stock ticker data
+    tag_bypass:
+      - 4341944
   - name: syncgithub
     description: Golang helper to sync GitHub repos
+    tag_bypass:
+      - 4341944
   - name: targit
     description: Tool for adding GitHub release assets
+    tag_bypass:
+      - 4341944
   - name: templates-s3
   - name: thanksgiving
   - name: timber
     description: Simple golang logging library
+    tag_bypass:
+      - 4341944
   - name: unifi-site
   - name: userinput
     description: Simple user input library
+    tag_bypass:
+      - 4341944
   - name: voyager
     description: Helper for assuming roles on AWS accounts
+    tag_bypass:
+      - 4341944
   - name: watchdog-lambda
     description: Watchdog service via AWS Lambda
+    tag_bypass:
+      - 4341944
   - name: wh31e
     description: Capture WH31E events and serve in Prometheus format
+    tag_bypass:
+      - 4341944
   - name: yubiotp
     description: Fetch MFA code from multiple connected yubikeys
+    tag_bypass:
+      - 4341944
   amylum:
   - name: .github
-  - name: build
-    description: Docker container for building packages
-  - name: repo
-    homepage_url: https://repo.scrtybybscrty.org/
-    description: Arch package repository
   - name: s3repo
     description: Simple library for interacting with Archlinux repos in S3
   armorfret:
@@ -163,36 +243,65 @@ orgs:
   - name: ci-helpers
   - name: terraform-aws-acm-certificate
     description: Terraform module for provisioning ACM TLS certificates
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-apigw-lambda
     description: AWS API Gateway backed by a Lambda function
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-lambda
     description: Terraform module for deploying AWS Lambdas
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-lambda-blindclock
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-lambda-frame
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-lambda-githubauth
     description: Terraform module for provisioning akerl/github-auth-lambda
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-lambda-hookexporter
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-lambda-madlibrarian
     description: Terraform module for provisioning akerl/madlibrarian-lambda
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-lambda-s3authproxy
     description: AWS Lambda for generated signed S3 URLs
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-lambda-watchdog
     description: Module for deploying watchdog-lambda
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-r53-certbot
-    description: Terraform module for delegating a zone for certbot to manage LetsEncrypt
-      certificates
+    description: Terraform module for delegating a zone for certbot to manage LetsEncrypt certificates
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-r53-zone
-    description: Terraform module for provisioning Route53 zones with some default
-      records
+    description: Terraform module for provisioning Route53 zones with some default records
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-s3-configvault
     description: Manage S3 bucket for shared server configuration
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-s3-publish
     description: Terraform module for provisioning S3 buckets for object publishing
+    tag_bypass:
+      - 4341944
   - name: terraform-aws-s3-website
     description: Terraform module for provisioning TLS-enabled S3-hosted static sites
+    tag_bypass:
+      - 4341944
   - name: terraform-provider-awscreds
-    description: Terraform Provider to generate IAM access keys without storing the
-      secret in the statefile
+    description: Terraform Provider to generate IAM access keys without storing the secret in the statefile
+    tag_bypass:
+      - 4341944
   dock0:
   - name: .github
   - name: action-helper
@@ -205,17 +314,22 @@ orgs:
     description: Build container
   - name: dock0
     description: Arch Docker host generator
+    tag_bypass:
+      - 4341944
   - name: ducktape
     description: Remote tarball unpacker for Docker images
+    tag_bypass:
+      - 4341944
   - name: pkgforge
     description: Container for building software
   - name: pkgforge-golang
     description: Helper for building golang packages
   - name: pkgforge-golang-cross
-    description: Pkgforge Docker image preloaded with Golang and cross-compilation
-      libraries
+    description: Pkgforge Docker image preloaded with Golang and cross-compilation libraries
   - name: tarball_arch
-    description: Barebones tarball contain Archlinux for minimal containersc
+    description: Barebones tarball contain Archlinux for minimal containers
+    tag_bypass:
+      - 4341944
   halyard:
   - name: .github
   - name: halyard
