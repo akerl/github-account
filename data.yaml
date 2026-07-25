@@ -308,12 +308,14 @@ orgs:
     description: Helpers for GitHub Actions
   - name: arch
     description: Minimal base Arch image
+    tag_bypass:
+      - 4341944
   - name: base_arch
     description: Base Archlinux package
+    tag_bypass:
+      - 4341944
   - name: build
     description: Build container
-  - name: dock0
-    description: Arch Docker host generator
     tag_bypass:
       - 4341944
   - name: ducktape
@@ -322,10 +324,16 @@ orgs:
       - 4341944
   - name: pkgforge
     description: Container for building software
+    tag_bypass:
+      - 4341944
   - name: pkgforge-golang
     description: Helper for building golang packages
+    tag_bypass:
+      - 4341944
   - name: pkgforge-golang-cross
     description: Pkgforge Docker image preloaded with Golang and cross-compilation libraries
+    tag_bypass:
+      - 4341944
   - name: tarball_arch
     description: Barebones tarball contain Archlinux for minimal containers
     tag_bypass:
