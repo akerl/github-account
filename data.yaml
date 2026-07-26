@@ -21,6 +21,8 @@ orgs:
   - name: adventofcode
     description: Advent of Code problems
   - name: alfred-switchaudio
+    tag_bypass:
+      - 4341944
   - name: aws-account
     description: Configuration for my AWS account
   - name: ballista
