@@ -56,6 +56,10 @@ orgs:
   - name: dcs-library
   - name: dotfiles
     description: Personal system environment
+  - name: flotilla
+    description: Fleet with mods
+    tag_bypass:
+      - 4341944
   - name: frame
     tag_bypass:
       - 4341944
