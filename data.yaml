@@ -242,6 +242,8 @@ orgs:
   - name: .github
   - name: s3repo
     description: Simple library for interacting with Archlinux repos in S3
+    tag_bypass:
+      - 4341944
   armorfret:
   - name: .github
   - name: ci-helpers
