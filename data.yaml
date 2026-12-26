@@ -64,8 +64,6 @@ orgs:
   - name: frame
     tag_bypass:
       - 4341944
-  - name: gandi-account
-    description: Gandi account configuration
   - name: github-account
   - name: github-auth-lambda
     description: Handle Github OAuth via a Lambda
