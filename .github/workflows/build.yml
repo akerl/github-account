@@ -4,15 +4,13 @@ name: Build
   push:
     branches:
     - main
-    tags:
-    - "**"
   pull_request:
 jobs:
   build:
     name: Build
     runs-on: ubuntu-latest
     env:
-      TERRAFORM_VERSION: 1.15.8
+      TERRAFORM_VERSION: 1.17.3
     steps:
     - name: Checkout
       uses: actions/checkout@v7
@@ -30,11 +28,9 @@ jobs:
       run: "~/tfbin/terraform fmt -write=false -diff=true -check"
     - name: Check plan
       run: "~/tfbin/terraform plan -detailed-exitcode -input=false"
-      env:
-        GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
     - name: Post to hook-exporter
-      run: "./.github/exporter.sh"
-      env:
-        EXPORTER_TOKEN: "${{ secrets.EXPORTER_TOKEN }}"
-        JOB_STATUS: "${{ job.status }}"
+      uses: akerl/.github/actions/hook-exporter@main
+      with:
+        token: ${{ secrets.EXPORTER_TOKEN }}
+        status: ${{ job.status }}
       if: always() && github.ref == 'refs/heads/main'
