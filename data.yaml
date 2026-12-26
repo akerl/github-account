@@ -14,8 +14,6 @@ labels:
 orgs:
   akerl:
   - name: .github
-  - name: Alfred-Audio-Device
-    description: http://michael.thegrebs.com/2013/01/18/alfred2-audio-device/
   - name: accounting
     description: Personal ledger
   - name: adventofcode
@@ -46,9 +44,10 @@ orgs:
     description: Tool for managing configvault contents
     tag_bypass:
       - 4341944
-  - name: cultivator
-  - name: cultivator-puppetfile
-  - name: cultivator-rubygems
+  - name: cvebot
+    description: CVE Slackbot
+    tag_bypass:
+      - 4341944
   - name: cymbal
     description: Converts Ruby hash keys to symbols
     tag_bypass:
@@ -56,6 +55,8 @@ orgs:
   - name: dcs-library
   - name: dotfiles
     description: Personal system environment
+  - name: fleet-config
+    description: Fleet site configuration
   - name: flotilla
     description: Fleet with mods
     tag_bypass:
@@ -92,8 +93,6 @@ orgs:
   - name: goodcop
     tag_bypass:
       - 4341944
-  - name: grafana-json
-  - name: grafana-json-ledger
   - name: hf-library
     description: Quotes
   - name: hook-exporter
@@ -120,7 +119,8 @@ orgs:
     tag_bypass:
       - 4341944
   - name: lambda-basic-auth
-  - name: ledgergraph
+    tag_bypass:
+      - 4341944
   - name: ledgerhelpers
     description: Helpers for my use of Ledger CLI
   - name: libledger
@@ -174,7 +174,6 @@ orgs:
   - name: plaid-bootstrap
   - name: quotes
     description: Collection of quotes
-  - name: repo-checks
   - name: s3-auth-proxy
     description: Authenticated Lambda to proxy requests to S3
     tag_bypass:
