@@ -123,6 +123,8 @@ orgs:
     description: Helpers for my use of Ledger CLI
   - name: libledger
     description: Library for reading and writing Ledger transactions
+    tag_bypass:
+      - 4341944
   - name: linode-account
     description: Terraform for my Linode account
   - name: littlesnitch
