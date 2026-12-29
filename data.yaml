@@ -123,6 +123,8 @@ orgs:
     description: Helpers for my use of Ledger CLI
   - name: libledger
     description: Library for reading and writing Ledger transactions
+    tag_bypass:
+      - 4341944
   - name: linode-account
     description: Terraform for my Linode account
   - name: littlesnitch
@@ -242,6 +244,8 @@ orgs:
   - name: .github
   - name: s3repo
     description: Simple library for interacting with Archlinux repos in S3
+    tag_bypass:
+      - 4341944
   armorfret:
   - name: .github
   - name: ci-helpers
